@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "room": "trap",
+  "room": "entrance",
   "position": [
-    196,
+    800,
     500
   ],
-  "health": 44,
-  "score": 420,
-  "defeated": 4,
+  "health": 84,
+  "score": 305,
+  "defeated": 3,
   "weapons": {
     "owned": [
       "pistol"
     ],
     "ammo": {
       "pistol": [
-        8,
-        12
+        4,
+        60
       ]
     },
     "current": "pistol"
@@ -23,8 +23,7 @@
   "has_key": false,
   "guardian_defeated": false,
   "visited": [
-    "entrance",
-    "trap"
+    "entrance"
   ],
   "collected": {
     "entrance": [],
@@ -46,9 +45,7 @@
     "armory": [],
     "secret": [],
     "treasure": [],
-    "trap": [
-      0
-    ],
+    "trap": [],
     "guardian": [],
     "diamond": []
   }
